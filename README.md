@@ -25,4 +25,4 @@
 
 ## ライセンス
 
-WINTICKET Keirin Columns は [MIT license](LICENSE) の元で公開されています。
+WINTICKET Keirin Columns は [MIT license](LICENSE) の下で公開されています。
